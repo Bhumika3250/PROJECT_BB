@@ -1,0 +1,10 @@
+
+tensorflow
+keras
+streamlit
+numpy
+pillow
+matplotlib
+kagglehub
+nltk
+tqdm
