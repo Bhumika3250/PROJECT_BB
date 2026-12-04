@@ -1,107 +1,92 @@
 # Image Caption Generator Using Deep Learning
 
-> **Important:** This README is a template. Replace every **[CONFIRM]** item with details from your actual code and results before publishing. Do not claim features you did not implement.
+## Project Overview
 
-## Overview
-This project explores automatic image caption generation: a system receives an image and generates a natural-language description.
+This project focuses on generating natural-language descriptions for images using deep learning techniques.
 
-**[CONFIRM]** In 2–4 sentences, describe what you actually built and your personal contribution during the internship.
+The system processes an input image, extracts visual features and generates a descriptive caption based on the image content.
 
 ## Objectives
-- Explore how image features can support caption generation.
-- Understand image preprocessing and sequence generation.
-- Build and evaluate an image-captioning approach.
 
-**[CONFIRM]** Keep only objectives that match your actual work.
+- Develop an image caption generation system using deep learning.
+- Extract image features using a pretrained CNN model.
+- Generate captions using an LSTM-based sequence model.
+- Evaluate generated captions using BLEU scores.
 
-## Technologies
-The project notes mention these technologies. Retain only those used in your implementation:
+## Technologies Used
+
 - Python
-- TensorFlow / Keras
-- CNN
-- LSTM
-- NLP
-- Jupyter Notebook / Google Colab
+- TensorFlow and Keras
+- VGG16
+- CNN and LSTM
+- NumPy
+- Pillow
+- Matplotlib
+- Streamlit
 
 ## Dataset
-**[CONFIRM]** Add the dataset name, source, licence/usage conditions, and format used by your code.
 
-Do not upload datasets unless redistribution is permitted. For large or restricted datasets, document where they can be obtained instead. Remove personal or confidential information.
+The project notebook uses the Flickr8k image-caption dataset.
+
+The dataset is used for image processing, caption preprocessing, model training and evaluation.
+
+Note: The dataset is not included in this repository. Users must obtain it separately and comply with its applicable terms.
 
 ## Methodology
-The notes describe a possible CNN–LSTM workflow. Verify it against your notebook before presenting it as your implemented approach:
-1. Provide an input image.
-2. Preprocess the image.
-3. Extract image features using a CNN.
-4. Prepare caption text (for example, tokenization and sequence padding).
-5. Use an LSTM-based sequence model to predict caption words.
-6. Stop when an end token is generated or a stopping limit is reached.
 
-**[CONFIRM]** Edit these steps to match your actual code.
+The project follows these main steps:
 
-## Repository Structure
-Update this tree to match the files you really upload.
+1. Load and preprocess images and captions.
+2. Clean captions and prepare the vocabulary.
+3. Extract image features using the VGG16 model.
+4. Prepare image and text inputs for training.
+5. Build a CNN-LSTM-based caption generation model.
+6. Train the model to predict caption sequences.
+7. Generate captions for input images.
+8. Evaluate generated captions using BLEU metrics.
 
-```text
-PROJECT_BB/
-├── README.md
-├── .gitignore
-├── requirements.txt          # Add after verifying dependencies
-├── docs/
-│   ├── Abstract.pdf          # Only if approved for public sharing
-│   ├── Algorithm_Dataset.pdf # Only if approved for public sharing
-│   └── ARCHITECTURE.md
-├── notebooks/
-│   └── your_actual_notebook.ipynb
-├── src/
-│   └── your_actual_python_files
-└── results/
-    └── genuine_output_screenshots
-```
+## Project Structure
 
-## Setup and Usage
-**[CONFIRM]** Add steps tested with your actual files and environment.
+- `Image_Caption_Generator.ipynb` – Main notebook containing the project workflow.
+- `captioner.py` – Image caption generation and supporting functions.
+- `app.py` – Streamlit application.
+- `requirements.txt` – Python dependencies.
+- `docs/ARCHITECTURE.md` – Project architecture documentation.
+- `VIVA_QUESTIONS.md` – Project study and viva preparation material.
 
-A typical virtual-environment setup:
+## Installation and Setup
 
-```bash
-python -m venv .venv
-```
+1. Clone this repository:
 
-Windows:
-```bash
-.venv\Scripts\activate
-```
+   `git clone https://github.com/Bhumika3250/PROJECT_BB.git`
 
-macOS / Linux:
-```bash
-source .venv/bin/activate
-```
+2. Navigate to the project folder:
 
-After creating a verified `requirements.txt`:
-```bash
-pip install -r requirements.txt
-```
+   `cd PROJECT_BB`
 
-Then document the exact notebook or command needed to run your project.
+3. Install the required dependencies:
 
-## Results
-Add only genuine results from your implementation:
-- **[CONFIRM]** Sample input/output images.
-- **[CONFIRM]** Training or validation plots, if generated.
-- **[CONFIRM]** Evaluation metrics (such as BLEU) only if calculated; include evaluation setup and actual scores.
-- **[CONFIRM]** Observed limitations.
+   `pip install -r requirements.txt`
 
-Do not present illustrative diagrams or example captions as model outputs.
+4. Open `Image_Caption_Generator.ipynb` in Google Colab or Jupyter Notebook.
 
-## My Contribution
-**[CONFIRM]** Describe your contribution accurately. Mention only stages you personally completed, such as data preparation, preprocessing, model implementation, training, testing, evaluation, documentation, or presentation.
+5. Configure the dataset and execute the notebook cells.
 
-## Limitations and Future Work
-**[CONFIRM]** List limitations you observed and realistic improvements.
+Note: The Streamlit application requires the trained model and vocabulary files generated by the notebook. These files are not currently included in the repository.
+
+## Results and Evaluation
+
+The notebook includes code for model training, caption generation and BLEU-1/BLEU-2 evaluation.
+
+Actual training results and evaluation scores will be added after successful execution and verification.
+
+## Future Improvements
+
+- Improve caption quality and accuracy.
+- Experiment with different deep learning architectures.
+- Improve the web application interface.
+- Evaluate performance on additional image datasets.
 
 ## Acknowledgements
-Credit datasets, libraries, tutorials, and other sources as required by their licences and terms.
 
-## Confidentiality
-Before publishing, confirm you are permitted to share all source code, documents, screenshots, model files, and data. Do not publish company-owned confidential material, credentials, or private datasets without authorization.
+This project was developed as part of an internship project focused on deep learning and image caption generation.
