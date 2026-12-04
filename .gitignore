@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and generated model artifacts (review before committing)
+data/
+datasets/
+*.h5
+*.keras
+*.pkl
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
